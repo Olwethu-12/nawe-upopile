@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.naweupopilestudios.co.za/sitemap.xml
